@@ -1,0 +1,18 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environments
+virt/
+env/
+.venv/
+
+# Operating System
+.DS_Store
+thumbs.db
